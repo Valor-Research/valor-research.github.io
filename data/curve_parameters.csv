@@ -7459,6 +7459,7 @@ date,curve,publisher,b0,b1,b2,b3,tau1,tau2
 2026-12-22,bund,Deutsche Bundesbank,4.065410,-1.273060,19.593150,-21.115570,1.679090,1.838500
 2026-12-23,bund,Deutsche Bundesbank,4.080910,-1.336460,20.206530,-21.660240,1.645260,1.804440
 2026-12-28,bund,Deutsche Bundesbank,4.124160,-1.423950,20.630950,-22.073310,1.607200,1.766530
+2026-12-29,bund,Deutsche Bundesbank,4.167030,-1.452330,21.011100,-22.445950,1.615390,1.768570
 1961-06-14,treasury,Board of Governors of the Federal Reserve System,3.917606,-1.277955,-1.949397,0.000000,0.339218,-9.999900e+02
 1961-06-15,treasury,Board of Governors of the Federal Reserve System,3.978498,-1.257404,-2.247617,0.000000,0.325775,-9.999900e+02
 1961-06-16,treasury,Board of Governors of the Federal Reserve System,3.984350,-1.429538,-1.885024,0.000000,0.348817,-9.999900e+02
@@ -24552,3 +24553,8 @@ date,curve,publisher,b0,b1,b2,b3,tau1,tau2
 2026-12-16,treasury,Board of Governors of the Federal Reserve System,0.001370,4.671041,-5.450630e+02,5.560275e+02,12.665223,12.835605
 2026-12-17,treasury,Board of Governors of the Federal Reserve System,0.003008,4.695198,-4.745622e+02,4.858328e+02,14.240929,14.444372
 2026-12-18,treasury,Board of Governors of the Federal Reserve System,0.003271,4.716437,-4.844183e+02,4.956472e+02,14.119419,14.321529
+2026-12-21,treasury,Board of Governors of the Federal Reserve System,0.002800,4.732135,-4.651320e+02,4.765001e+02,15.130710,15.347501
+2026-12-22,treasury,Board of Governors of the Federal Reserve System,0.003268,4.729247,-4.985318e+02,5.099170e+02,14.746269,14.947206
+2026-12-23,treasury,Board of Governors of the Federal Reserve System,0.002693,4.757806,-5.243914e+02,5.357369e+02,14.329072,14.518239
+2026-12-24,treasury,Board of Governors of the Federal Reserve System,0.001676,4.773672,-5.178325e+02,5.291637e+02,13.765942,13.956454
+2026-12-25,treasury,Board of Governors of the Federal Reserve System,,,,,,
